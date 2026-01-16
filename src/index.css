@@ -1,0 +1,14 @@
+@import "tailwindcss";
+html{
+  min-height: 100vh;
+}
+body{
+  height: 100vh;
+}
+#root{
+
+  height: 100%;
+  
+  color: black;
+  font-family: 'Poppins', sans-serif;
+}
